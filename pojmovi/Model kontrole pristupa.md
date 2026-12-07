@@ -19,9 +19,12 @@ Ako Jelena traži fakturu iz svog otvorenog zahteva, čitanje se dozvoljava. Ako
 
 ## Kontraprimer
 
-Fakturis postavi poslovni zahtev „Zaposleni u podršci smeju da vide samo fakture koje su im potrebne za rad.“ To je politika kontrole pristupa. Ona postavlja ograničenje, a ostavlja otvorenim kako će sistem utvrditi da li je Jeleni određena faktura potrebna za rad.
+Fakturis postavi bezbednosni zahtev „Zaposleni u podršci smeju da vide samo fakture koje su im potrebne za rad.“ Zahtev utvrđuje ograničenje pristupa fakturama. Da bi se primenio pri odlučivanju, potrebno je precizirati pod kojim uslovima se faktura smatra potrebnom za rad zaposlenog.
 
 ## Napomene
 
 - [[Kontrola pristupa]] u Fakturisu obuhvata pravilo o čitanju faktura i njegovu primenu.
-- **Model** opisuje koje uslove treba proveriti da bi Jelena mogla da pročita fakturu. **Mehanizam kontrole pristupa** je serverski kod koji pri konkretnom zahtevu proverava te uslove i, prema ishodu provere, vraća PDF ili odbija zahtev.
+- **Bezbednosni zahtev** određuje šta pristup resursu mora da zadovolji. U kontraprimeru zahteva da podrška čita samo fakture koje su joj potrebne za rad.
+- **Politika kontrole pristupa** je skup pravila koja određuju pod kojim uslovima se pojedine radnje nad resursima dozvoljavaju ili odbijaju. Jedno pravilo te politike u Fakturisu precizira zahtev iz kontraprimera: zaposlenom u podršci dozvoljava se čitanje fakture ako postoji otvoren zahtev za podršku koji mu je dodeljen i odnosi se na tu fakturu. Drugo pravilo može da uređuje ko sme da izmeni fakturu.
+- **Model kontrole pristupa** određuje kako se pravilo izražava i na osnovu kojih podataka se proverava. U [[Kontrola pristupa zasnovana na odnosima|ReBAC-u]] pravilo čitanja koristi vezu između zaposlenog i dodeljenog zahteva za podršku, pa vezu između tog zahteva i fakture.
+- **Mehanizam kontrole pristupa u primeru** je serverski kod koji pri konkretnom zahtevu proverava te uslove i, prema ishodu provere, vraća PDF ili odbija zahtev.
