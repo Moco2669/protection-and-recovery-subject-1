@@ -25,4 +25,4 @@ Fakturis ima ista tri servisa, raspoređena u odvojene mrežne segmente. Pravila
 
 - **Opseg primene.** Mrežna pravila mogu da kontrolišu komunikaciju između servisa koji razmenjuju zahteve preko mreže. Pozivi funkcija između modula unutar istog procesa ne prolaze kroz tu mrežnu kontrolu. [NIST SP 800-207A, kontrola pristupa između aplikacija i servisa](https://csrc.nist.gov/pubs/sp/800/207/a/final)
 - **Veza sa pretpostavkom kompromitovanja.** U [[Zero Trust arhitektura|Zero Trust arhitekturi]] mikrosegmentacija ograničava do kojih resursa kompromitovani servis može direktno da dođe.
-- **Mrežna veza i radnja u aplikaciji.** Pravilo mikrosegmentacije određuje da li jedan servis može da se poveže sa drugim. Servis koji prima zahtev zasebno proverava dozvolu za traženu radnju, prema primenjenom [[Model kontrole pristupa|modelu kontrole pristupa]].
+- **Mrežna veza i radnja u aplikaciji.** Pravilo mikrosegmentacije određuje da li jedan servis može da se poveže sa drugim. Servis koji prima zahtev zasebno proverava pravo na traženu radnju, prema primenjenom [[Model kontrole pristupa|modelu kontrole pristupa]].

@@ -20,7 +20,7 @@ U [[Fakturis|Fakturisu]] važi ilustrativno pravilo da zaposleni sme da pregleda
 
 ## Kontraprimer
 
-Fakturis vodi evidenciju o tome kome su zahtevi dodeljeni, dok pri pregledu fakture proverava samo da li korisnik ima ulogu „Korisnička podrška“. Jelena tada može da pregleda obe fakture. Veze postoje u evidenciji, ali odluka o pristupu proizlazi iz dozvole dodeljene ulozi, prema [[Kontrola pristupa zasnovana na ulogama|kontroli pristupa zasnovanoj na ulogama]].
+Fakturis vodi evidenciju o tome kome su zahtevi dodeljeni, dok pri pregledu fakture proverava samo da li korisnik ima ulogu „Korisnička podrška“. Jelena tada može da pregleda obe fakture. Veze postoje u evidenciji, ali odluka o pristupu proizlazi iz prava pristupa dodeljenog ulozi, prema [[Kontrola pristupa zasnovana na ulogama|kontroli pristupa zasnovanoj na ulogama]].
 
 ## Napomene
 

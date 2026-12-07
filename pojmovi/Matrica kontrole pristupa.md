@@ -30,5 +30,5 @@ Spisak „Zahtev za fakturu A dodeljen je Jeleni, a zahtev za fakturu B njenom k
 
 - Matrica pokazuje koja prava postoje u datom stanju sistema. Beleška [[Model kontrole pristupa]] objašnjava kako se do tih prava dolazi.
 - Subjekt može biti i program. Na primer, [[Softverski proizvod|softverski proizvod]] Fakturisa pristupa [[Baza podataka|bazi podataka]] preko [[Servisni nalog|servisnog naloga]], pa matrica može da prikaže prava tog naloga nad tabelama.
-- U ovom primeru red „Jelena“ prikazuje prava konkretnog subjekta. U tabeli uloga i resursa, pomenutoj u belešci [[Kontrola pristupa]], red „Korisnička podrška“ prikazuje dozvole dodeljene ulozi. Da iz te tabele utvrdimo Jelenina prava, treba nam i podatak o tome koje su joj uloge dodeljene.
+- U ovom primeru red „Jelena“ prikazuje prava konkretnog subjekta. U tabeli uloga i resursa, pomenutoj u belešci [[Kontrola pristupa]], red „Korisnička podrška“ prikazuje prava pristupa dodeljena ulozi. Da iz te tabele utvrdimo Jelenina prava, treba nam i podatak o tome koje su joj uloge dodeljene.
 - **Lista kontrole pristupa** (access control list, ACL) navodi ko ima koja prava nad jednim resursom. U klasičnoj matrici odgovara jednoj koloni. Na primer, ACL za fakturu A navodi da Jelena ima pravo čitanja.

@@ -19,7 +19,7 @@ Zaposlena iz finansija preuzima izveštaj sa [[Poslovni računar|poslovnog lapto
 
 ## Kontraprimer
 
-U drugom primeru Fakturis dozvolu za preuzimanje izveštaja o uplatama dodeljuje ulozi „Finansije“. Zaposlena dobija pristup preko te uloge, pa sistem dozvoljava preuzimanje sa oba računara. To je primer [[Kontrola pristupa zasnovana na ulogama|kontrole pristupa zasnovane na ulogama]].
+U drugom primeru Fakturis pravo na preuzimanje izveštaja o uplatama dodeljuje ulozi „Finansije“. Zaposlena dobija pristup preko te uloge, pa sistem dozvoljava preuzimanje sa oba računara. To je primer [[Kontrola pristupa zasnovana na ulogama|kontrole pristupa zasnovane na ulogama]].
 
 ## Napomene
 
