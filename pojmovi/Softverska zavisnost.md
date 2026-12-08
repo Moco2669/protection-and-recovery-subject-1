@@ -8,7 +8,7 @@ sloj: temelj
 # Softverska zavisnost (software dependency)
 
 ## Definicija
-Softverska zavisnost je softverska biblioteka ili drugi paket koji je razvio neko drugi, a [[Softverski proizvod|softverski proizvod]] ga ugrađuje ili učitava i bez njega ne može da se izgradi ili izvršava.
+Softverska zavisnost je softverska biblioteka ili drugi paket, odvojen od koda proizvoda, koji [[Softverski proizvod|softverski proizvod]] ugrađuje ili učitava i bez kojeg ne može da se izgradi ili izvršava.
 
 ## Primer
 U ilustrativnoj postavci, proizvod [[Fakturis|Fakturisa]] napisan je u Python-u. Za pozive [[Spoljni servis|spoljnog servisa]] za naplatu koristi biblioteku `requests`, a za vezu sa [[Baza podataka|bazom]] drajver `psycopg`. To su **direktne** zavisnosti: programeri su ih sami naveli. `requests` za svoj rad koristi `urllib3`, `idna` i druge pakete. To su **tranzitivne** zavisnosti: proizvod ih nije tražio, ali se instaliraju i izvršavaju zajedno sa njim.
@@ -21,4 +21,5 @@ Kontraprimer: sama PostgreSQL [[Baza podataka|baza]] nije softverska zavisnost u
 - **Tranzitivnih je više.** Obično ih je više nego direktnih i retko ih iko pregleda. Zbog toga [[Spisak softverskih komponenti]] navodi i njih.
 - Razlikuju se zavisnosti potrebne za rad i one potrebne samo za razvoj i izgradnju (alati za testove, kompajleri). Druge ne ulaze u [[Softverski artefakt|artefakt]], ali se izvršavaju u [[Lanac snabdevanja softvera|lancu snabdevanja]].
 - „Softverska biblioteka“ je u ovoj bazi pretpostavljen pojam ([[odluke]]). Ova beleška ne definiše biblioteku, nego odnos: biblioteka je zavisnost u odnosu na proizvod koji je koristi.
-- Zavisnost dolazi iz [[Registar paketa|registra paketa]]. Ako sadrži javno poznatu ranjivost, to je [[Ranjiva zavisnost|ranjiva zavisnost]]; ako sadrži namerno ubačen štetan kod, to je [[Zlonamerni paket|zlonamerni paket]].
+- **Javne i interne zavisnosti.** Zavisnost ne određuje autor, nego odnos prema proizvodu. Većinu zavisnosti razvili su drugi i preuzimaju se iz javnog registra (`requests`), ali i interni paket organizacije je zavisnost proizvoda koji ga koristi. U ilustrativnoj postavci to je `fakturis-pdf` iz privatnog registra ([[Registar paketa]], [[Napad zabunom zavisnosti]]). Razlikuju se po tome ko kontroliše njihov kod i registar, pa i po tome da li tok od registra prelazi granicu poverenja.
+- Zavisnost dolazi iz [[Registar paketa|registra paketa]]. Ako sadrži ranjivost, to je [[Ranjiva zavisnost|ranjiva zavisnost]]; ako sadrži namerno ubačen štetan kod, to je [[Zlonamerni paket|zlonamerni paket]].

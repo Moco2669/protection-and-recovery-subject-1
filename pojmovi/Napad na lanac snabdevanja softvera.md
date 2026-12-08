@@ -17,9 +17,10 @@ Kontraprimer: napadač koji šalje pripremljen zahtev preko forme za fakture u [
 
 ## Napomene
 - **Dva napada u jednom.** ENISA ovakav napad opisuje kao spoj najmanje dva napada: jednog na dobavljača i drugog, preko dobavljača, na krajnji cilj. Prema definiciji napada sa predavanja, prvi deo niza radnji je sticanje mogućnosti koju napadač nema: da njegov kod uđe u proizvod.
-- **Vrste u ovoj bazi**, prema karici koja je kompromitovana:
-  - zavisnost iz javnog registra: [[Zlonamerni paket]], do kog napadač dolazi i preko [[Napad sličnim imenom paketa|napada sličnim imenom paketa]] i [[Napad zabunom zavisnosti|napada zabunom zavisnosti]]
+- **Vrste napada u ovoj bazi**, prema karici preko koje napadač ubacuje kod:
+  - zavisnost iz registra paketa: [[Napad sličnim imenom paketa]] i [[Napad zabunom zavisnosti]]; preuzimanje postojećeg paketa (ukradenim nalogom održavaoca ili predajom održavanja, kao kod event-stream-a) nema zasebnu belešku
   - sistem za izgradnju: [[Kompromitovanje izgradnje]]
+- **Sredstvo napada nije vrsta napada.** [[Zlonamerni paket]] je sredstvo kojim se izvode napadi preko zavisnosti, kao što je [[Eksploit]] sredstvo za iskorišćavanje ranjivosti. Napad je ceo niz radnji kojim napadač postigne da se paket objavi i instalira.
 - **Ranjiva zavisnost nije napad na lanac.** Kada napadač iskoristi poznatu grešku u biblioteci koju proizvod koristi, on napada proizvod neposredno, a dobavljač nije kompromitovan. To je [[Ranjiva zavisnost|ranjiva zavisnost]] i napad iskorišćavanjem ranjivosti. Neki izvori i to svrstavaju u rizike lanca snabdevanja, ali ne i u napade na njega.
 - **Tipovi pretnji.** Ubacivanje koda u tuđi paket ili artefakt je [[Narušavanje integriteta podataka|narušavanje integriteta]] koda. Paket koji se izdaje za drugi je [[Lažno predstavljanje|lažno predstavljanje]]. Krajnji ishod zavisi od ubačenog koda: najčešće krađa tajni ([[Narušavanje poverljivosti podataka]]) ili zadnja vrata.
 - **Domet.** Jedna kompromitovana karika pogađa sve koji je koriste. Zato su popularne biblioteke i alati privlačna meta.

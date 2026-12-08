@@ -18,11 +18,12 @@ Ilustrativno za [[Fakturis]]: Milan dodaje biblioteku i u `requirements.txt` upi
 Kontraprimer: kod [[Napad zabunom zavisnosti|napada zabunom zavisnosti]] ime napadačevog paketa jednako je imenu pravog, a grešku pravi menadžer paketa, ne čovek.
 
 ## Napomene
-- **Načini građenja imena:** slovna greška ili zamenjena slova (`reqeusts`), izostavljena ili dodata crtica (`crossenv`), druga interpunkcija (`python-dateutil` / `python_dateutil`), drugi redosled reči, naziv iz drugog ekosistema (ime poznatog npm paketa objavljeno na PyPI).
+- **Načini građenja imena:** slovna greška ili zamenjena slova (`reqeusts`), izostavljena ili dodata crtica (`crossenv`), dodat deo imena (`python3-dateutil` umesto `python-dateutil`, PyPI 2019), drugi redosled reči, naziv iz drugog ekosistema (ime poznatog npm paketa objavljeno na PyPI).
 - **Lažno predstavljanje.** Paket se izdaje za drugi, pa je ovo oblik [[Lažno predstavljanje|lažnog predstavljanja]]: programer prihvata pogrešno poreklo koda.
 - **Paket često radi.** Napadački paket često zavisi od pravog ili kopira njegov kod, tako da proizvod radi i greška se ne primećuje.
 - **Izmišljena imena.** Asistenti za programiranje zasnovani na jezičkim modelima ponekad predlažu nepostojeće pakete. Ako napadač objavi paket pod tim imenom, programer koji prihvati predlog instalira ga. Za ovu varijantu koristi se naziv „slopsquatting“.
 - npm odbija nova imena paketa koja se od postojećih razlikuju samo interpunkcijom. To otežava neke varijante, ali ne i slovne greške.
+- **Interpunkcija na PyPI-ju ne pravi novo ime.** Pri poređenju imena PyPI ne razlikuje velika i mala slova, a crticu, donju crtu i tačku svodi na isti znak (PEP 503). Zato su `python-dateutil` i `python_dateutil` isto ime, a ne dva paketa sličnih imena.
 
 ## Zaštita
 - Nova direktna zavisnost dodaje se kroz pregled izmene. Pri pregledu se proveravaju tačno ime i izvor paketa (stranica projekta, broj preuzimanja, održavaoci).

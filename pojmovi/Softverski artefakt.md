@@ -17,7 +17,7 @@ Kontraprimer: izvorni kod u repozitorijumu nije artefakt, jer nije nastao izgrad
 
 ## Napomene
 - **Na serveru radi artefakt, ne repozitorijum.** Pregled koda (code review) proverava repozitorijum. Ako se artefakt razlikuje od onoga što bi iz pregledanog koda nastalo, pregled tu razliku ne vidi. To koristi [[Kompromitovanje izgradnje]].
-- **Paket iz registra je tuđi artefakt.** [[Softverska zavisnost]] preuzeta iz [[Registar paketa|registra paketa]] je artefakt koji je izgradio njen autor. Lanac jednog proizvoda tako sadrži artefakte iz mnogo tuđih lanaca.
+- **Paket iz registra je artefakt drugog lanca.** [[Softverska zavisnost]] preuzeta iz [[Registar paketa|registra paketa]] je artefakt koji je izgradio njen autor, najčešće druga organizacija. Lanac jednog proizvoda tako sadrži artefakte iz mnogo tuđih lanaca.
 - **Oznaka i otisak.** Artefakt se imenuje oznakom (`fakturis:2026.12.1`, `latest`) i identifikuje otiskom, [[Kriptografska heš funkcija|hešom]] sadržaja (`sha256:…`). Oznaka može kasnije da pokazuje na drugi sadržaj, a otisak ne. Kontrole koje treba da utvrde *koji tačno* artefakt se pokreće oslanjaju se na otisak: [[Zaključavanje verzija zavisnosti]] i [[Potpisivanje artefakata]].
 - U nekim izvorima (SSDF, SLSA) „artefakt“ ima šire značenje i obuhvata i izvorni kod, zapise o izgradnji i dokumentaciju. U ovoj bazi označava samo proizvod izgradnje.
 - [[Spisak softverskih komponenti]] opisuje sastav jednog artefakta.
