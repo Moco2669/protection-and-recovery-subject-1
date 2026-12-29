@@ -19,6 +19,7 @@ Zaposleni koristi zajedničko skladište poslovnih dokumenata.
 - **Kontrola:** dodela potrebnih prava po ulogama, provera dozvole pri pristupu i redovno preispitivanje prava.
 
 ## Napomene
+- **Kontrola pristupa i model kontrole pristupa.** Kontrola pristupa obuhvata pravila i postupke kojima sistem dodeljuje, proverava i ukida prava pristupa. [[Model kontrole pristupa]] opisuje logiku po kojoj se odlučuje o pristupu. U primeru sa poslovnim dokumentima, model zasnovan na ulogama određuje da pravo čitanja proizlazi iz uloge zaposlenog. Dodeljivanje uloge zaposlenom, provera prava pri otvaranju dokumenta i ukidanje prava kada mu više nije potrebno deo su sprovođenja kontrole pristupa.
 - Ovo je **oblast primene kontrola**, a ne nova kategorija paralelna podelama prema svrsi i načinu sprovođenja.
 - Provera dozvole je [[Tehnička kontrola|tehnička]] i [[Preventivna kontrola|preventivna kontrola]]. Odobravanje prava je organizaciona mera, a odlazak zaposlenog povezuje je sa kadrovskim postupkom.
 - Autentifikacija proverava identitet; autorizacija proverava dozvoljene radnje. Uspešna prijava ne daje pristup svim podacima.
